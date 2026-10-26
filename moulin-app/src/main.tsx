@@ -37,7 +37,6 @@ createRoot(document.getElementById('root')!).render(
               <Route path="*" element={<Home />} />
             </Route>
           </Routes>
-
         </BrowserRouter>
       </ThemeProvider>
     </CssBaseline>
