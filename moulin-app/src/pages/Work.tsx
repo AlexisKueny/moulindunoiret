@@ -55,8 +55,8 @@ const Work = () => {
                     { label: "Les architectes du moulin", value: "W1" },
                     { label: "Moulin en 2001", value: "W2" },
                     { label: "Période 2005 à 2015", value: "W3" },
-                    { label: "Période 2015 à 2020", value: "W4" },
-                    { label: "Période 2020 à 2027", value: "W5" },
+                    { label: "2015 à 2020", value: "W4" },
+                    { label: "2020 à 2027", value: "W5" },
                 ]}
             />
             
