@@ -1,15 +1,13 @@
 import { useState } from "react";
 import {Gallery} from "../common/Gallery";
 import NewsletterData from "../assets/Newsletter.json";
-import { MediaControls, PlayButton } from "../common/MediaControls";
+import { MediaControls } from "../common/MediaControls";
 
 const Newsletter = () => {
     const [selectedDisplay, setSelectedDisplay] = useState<string>("");
-    const [isPlaying, setIsPlaying] = useState<boolean>(false);
-   
-    const getDisplay = () => {
+    function getDisplay() {
         return <Gallery key="gallery" {...NewsletterData} />;
-    };
+    }
 
         return (
             <div style={{ 
