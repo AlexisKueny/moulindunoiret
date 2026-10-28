@@ -1,13 +1,21 @@
 import { useState } from "react";
 import {Gallery} from "../common/Gallery";
 import NewsletterData from "../assets/Newsletter.json";
-import { MediaControls } from "../common/MediaControls";
+
+import { MediaControls, PlayButton } from "../common/MediaControls";
 
 const Newsletter = () => {
-    const [selectedDisplay, setSelectedDisplay] = useState<string>("");
-    function getDisplay() {
-        return <Gallery key="gallery" {...NewsletterData} />;
-    }
+    const [selectedDisplay, setSelectedDisplay] = useState<string>("Newsletter");
+    const [isPlaying, setIsPlaying] = useState<boolean>(false);
+
+    const getDisplay = () => {
+            switch (selectedDisplay) {
+                case "NewsLetter":
+                     return <Gallery key="gallery" {...NewsletterData} />;
+                default:
+                    return null;
+            }
+        };
 
         return (
             <div style={{ 
@@ -45,6 +53,10 @@ const Newsletter = () => {
                         width: "100%", 
                         marginTop: 20
                     }}>
+                    <PlayButton 
+                        isPlaying={isPlaying}
+                        onTogglePlay={() => setIsPlaying(!isPlaying)}
+                    />
 
                     </div>
                 )}
