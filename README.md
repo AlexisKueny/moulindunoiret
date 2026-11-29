@@ -7,3 +7,5 @@ Site pour la restauration to moulin du Noiret à St-Jorioz
 2. Mettre à jour tout les modules du projet avec ```cd moulin-app;pnpm install```
 
 3. Lancer le serveur dev avec ```cd moulin-app;pnpm run dev```
+
+4. helllo

@@ -1,5 +1,5 @@
 import { Grow } from '@mui/material';
-import { LazyImage } from '../common/LazyImage';
+import { Image } from '../common/Image';
 
 const Home = () => {
     return (
@@ -25,8 +25,8 @@ const Home = () => {
                             Bienvenue sur le site de la restauration du moulin du Noiret à St Jorioz
                         </p>
  
-                        <LazyImage
-                            src="/moulin.gif"
+                        <Image
+                            src={`${import.meta.env.BASE_URL}moulin.gif`}
                             alt="moulin home"
                             style={{
                                 maxWidth: "90%",

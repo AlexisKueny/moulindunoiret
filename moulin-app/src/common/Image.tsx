@@ -1,28 +1,23 @@
-import { useState } from 'react';
-import { Skeleton, Box } from '@mui/material';
+import { Box } from '@mui/material';
 import type { JSX } from 'react';
 
-export interface LazyImageProps {
+export interface ImageProps {
     src: string;
     alt: string;
     width?: string | number;
     height?: string | number;
     style?: React.CSSProperties;
     onClick?: () => void;
-    loading?: 'lazy' | 'eager';
 }
 
-export const LazyImage = ({
+export const Image = ({
     src,
     alt,
     width = '100%',
     height = '100%',
     style,
     onClick,
-    loading = 'lazy',
-}: LazyImageProps): JSX.Element => {
-    const [isLoaded, setIsLoaded] = useState(false);
-
+}: ImageProps): JSX.Element => {
     return (
         <Box
             sx={{
@@ -33,23 +28,10 @@ export const LazyImage = ({
             }}
             onClick={onClick}
         >
-            {!isLoaded && (
-                <Skeleton
-                    variant="rectangular"
-                    width="100%"
-                    height="100%"
-                    sx={{
-                        position: 'absolute',
-                        top: 0,
-                        left: 0,
-                    }}
-                />
-            )}
             <img
                 src={src}
                 alt={alt}
-                loading={loading}
-                onLoad={() => setIsLoaded(true)}
+                loading="eager"
                 style={{
                     width: '100%',
                     height: '100%',

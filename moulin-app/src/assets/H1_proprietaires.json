@@ -4,16 +4,14 @@
       "url": "/Essai3.png",
       "caption": ""
     },
-    "text": {
+      "text": {
       "headline": "Les propriétaires du moulin",
       "body": ""
     }
   },
   "events": [
     {
-      "start_date": {
-        "year": 1
-      },
+
       "text": {
         "headline": "",
         "text": "Cliquer sur les images pour agrandir"
@@ -24,40 +22,34 @@
       }
     },
     {
-      "start_date": {
-        "year": 3
-      },
+
       "text": {
         "headline": "",
         "text": ""
       },
-      "media": {
+       "media": {
         "url": "/images_H1/P2.jpg",
-        "caption": "Détail"
+        "caption": ""
       }
     },
     {
-      "start_date": {
-        "year": 4
-      },
+
       "text": {
         "headline": "",
         "text": ""
       },
       "media": {
         "url": "/images_H1/P3.jpg",
-        "caption": "Détail"
+        "caption": ""
       }
     },
     {
-      "start_date": {
-        "year": 5
-      },
+
       "text": {
         "headline": "",
         "text": ""
       },
-      "media": {
+       "media": {
         "url": "/images_H1/P4.jpg",
         "caption": ""
       }
