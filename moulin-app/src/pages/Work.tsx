@@ -5,7 +5,7 @@ import W3Data from "../assets/W3_PremierLabel.json";
 import W4Data from "../assets/W4_DeuxiemeLabel.json";
 import W5Data from "../assets/W5_TroisiemLabel.json";
 import { Carousel, ConfigProvider } from 'antd';
-import { LazyImage } from "../common/LazyImage";
+import { Image } from "../common/Image";
 import { MediaControls, PlayButton } from "../common/MediaControls";
 
 interface WorkData {
@@ -80,7 +80,7 @@ const Work = () => {
                             >
                                 {currentData.images.map((imagePath, index) => (
                                     <div key={index}>
-                                        <LazyImage
+                                        <Image
                                             alt={`${currentData.title} - ${index + 1}`}
                                             src={imagePath}
                                             style={{ width: "100%", height: "400px", objectFit: "contain", marginBottom: "25px" }}                     
