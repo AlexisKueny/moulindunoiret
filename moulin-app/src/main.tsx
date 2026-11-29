@@ -10,7 +10,6 @@ import { blueGrey, grey } from '@mui/material/colors'
 import Work from './pages/Work.tsx'
 import History from './pages/History.tsx'
 import Project from './pages/Project.tsx'
-import Newsletter from './pages/Newsletter.tsx'
 import News from './pages/News.tsx'
 
 const theme = createTheme({
