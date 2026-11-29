@@ -2,7 +2,7 @@ import { ImageListItem, Modal, Box } from '@mui/material';
 import ImageList from '@mui/material/ImageList';
 import { useState } from 'react';
 import type { JSX } from 'react';
-import { LazyImage } from './LazyImage';
+import { Image } from './Image';
 
 export interface GalleryItem {
     img: string
@@ -41,10 +41,9 @@ export const Gallery = (data: GalleryProps): JSX.Element => {
                         onClick={() => setSelectedImage(item.img)}
                         sx={{ cursor: 'pointer' }}
                     >
-                        <LazyImage
+                        <Image
                             src={item.img}
                             alt={item.title!}
-                            loading="eager"
                             style={{ objectFit: 'contain' }}
                         />
                     </ImageListItem>
@@ -73,7 +72,7 @@ export const Gallery = (data: GalleryProps): JSX.Element => {
                         padding: 2,
                     }}
                 >
-                    <LazyImage
+                    <Image
                         src={selectedImage || ''}
                         alt="expanded"
                         style={{

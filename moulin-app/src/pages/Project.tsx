@@ -1,10 +1,10 @@
-import { LazyImage } from '../common/LazyImage';
+import { Image } from '../common/Image';
 
 const Project = () => {
     return (
         <>
             <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', margin: '20px 0' }}>
-                <LazyImage
+                <Image
                     width="50%"
                     height="auto"
                     src="/ProjetRoues.png"
